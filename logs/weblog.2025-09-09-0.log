@@ -1,0 +1,25 @@
+[TraceId: ] 2025-09-09 14:26:24.970 [main] INFO  com.kanny.weblog.web.WeblogWebApplication - Starting WeblogWebApplication using Java 1.8.0_371 on DESKTOP-34BDS1M with PID 19384 (C:\code\weblog\weblog\weblog-web\target\classes started by tx9 in C:\code\weblog\weblog)
+[TraceId: ] 2025-09-09 14:26:24.974 [main] INFO  com.kanny.weblog.web.WeblogWebApplication - The following profiles are active: prod
+[TraceId: ] 2025-09-09 14:26:26.039 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+[TraceId: ] 2025-09-09 14:26:26.049 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[TraceId: ] 2025-09-09 14:26:26.050 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+[TraceId: ] 2025-09-09 14:26:26.134 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+[TraceId: ] 2025-09-09 14:26:26.135 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1094 ms
+[TraceId: ] 2025-09-09 14:26:26.429 [main] INFO  o.s.b.a.web.servlet.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+[TraceId: ] 2025-09-09 14:26:26.539 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+[TraceId: ] 2025-09-09 14:26:26.548 [main] INFO  com.kanny.weblog.web.WeblogWebApplication - Started WeblogWebApplication in 2.324 seconds (JVM running for 3.208)
+[TraceId: ] 2025-09-09 14:26:40.137 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[TraceId: ] 2025-09-09 14:26:40.137 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[TraceId: ] 2025-09-09 14:26:40.138 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+[TraceId: 05c5e90a-1102-4fea-85d3-068520f12c01] 2025-09-09 14:26:40.298 [http-nio-8080-exec-2] INFO  c.kanny.weblog.common.aspect.ApiOperationLogAspect - ====== 请求开始: [测试接口], 入参: {"username":"admin","sex":1}, 请求类: TestController, 请求方法: test =================================== 
+[TraceId: 05c5e90a-1102-4fea-85d3-068520f12c01] 2025-09-09 14:26:40.311 [http-nio-8080-exec-2] INFO  c.kanny.weblog.common.aspect.ApiOperationLogAspect - ====== 请求结束: [测试接口], 耗时: 30ms, 出参: {"username":"admin","sex":1} =================================== 
+[TraceId: ] 2025-09-09 14:27:11.415 [main] INFO  com.kanny.weblog.web.WeblogWebApplication - Starting WeblogWebApplication using Java 1.8.0_371 on DESKTOP-34BDS1M with PID 3428 (C:\code\weblog\weblog\weblog-web\target\classes started by tx9 in C:\code\weblog\weblog)
+[TraceId: ] 2025-09-09 14:27:11.418 [main] INFO  com.kanny.weblog.web.WeblogWebApplication - The following profiles are active: prod
+[TraceId: ] 2025-09-09 14:27:12.417 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+[TraceId: ] 2025-09-09 14:27:12.426 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+[TraceId: ] 2025-09-09 14:27:12.427 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.56]
+[TraceId: ] 2025-09-09 14:27:12.506 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+[TraceId: ] 2025-09-09 14:27:12.506 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1043 ms
+[TraceId: ] 2025-09-09 14:27:12.782 [main] INFO  o.s.b.a.web.servlet.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+[TraceId: ] 2025-09-09 14:27:12.884 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+[TraceId: ] 2025-09-09 14:27:12.893 [main] INFO  com.kanny.weblog.web.WeblogWebApplication - Started WeblogWebApplication in 2.139 seconds (JVM running for 3.035)

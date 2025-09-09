@@ -1,0 +1,15 @@
+spring:
+  profiles:
+    # 默认激活 dev 环境
+    active: dev
+
+  server:
+    port: 8080
+
+#美化：不返回 null 值的字段，这里为了前端方便就没有设置了
+#而且，后面又设置了Jackson配置类
+#  jackson:
+#    # 设置后台返参，若字段值为 null, 则不返回
+#    default-property-inclusion: non_null
+#    # 设置日期字段格式
+#    date-format: yyyy-MM-dd HH:mm:ss
